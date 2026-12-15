@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Приглашаю тебя на свидание</title>
+<meta name="claude:search" content="Новогодняя романтичная открытка-приглашение на свидание: пульсирующее сердце в колпаке Деда Мороза, мигающая гирлянда, падающий снег и рукописная надпись «Приглашаю тебя на свидание». Без кнопок. Тёмно-красный фон с золотом.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marck+Script&display=swap" rel="stylesheet">
+<style>
+:root{--g1:#8a1238;--g2:#26050f;--ink:#fff4e0;--sub:#f7d58a}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{background:radial-gradient(circle at 50% 30%,var(--g1),var(--g2));color:var(--ink);display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;font-family:"Marck Script","Segoe Script","Brush Script MT",cursive}
+main{position:relative;z-index:2;padding:24px}
+.heart{width:min(64vw,290px);height:auto;animation:beat 2.6s ease-in-out infinite;filter:drop-shadow(0 0 6px #ff9ec7) drop-shadow(0 0 22px #ff2d7a) drop-shadow(0 0 46px rgba(255,45,122,.6))}
+.hw{position:relative;display:inline-block}
+.sp{position:absolute;font-style:normal;color:#fff3c4;text-shadow:0 0 8px #ffd54a,0 0 18px #ffb300;animation:tw2 2.2s ease-in-out infinite}
+@keyframes tw2{0%,100%{opacity:1;transform:scale(1) rotate(0)}50%{opacity:.3;transform:scale(.6) rotate(25deg)}}
+body::after{content:"";position:fixed;inset:calc(34px + env(safe-area-inset-top,0px)) 12px calc(14px + env(safe-area-inset-bottom,0px));border:2px solid #ff9ec7;border-radius:26px;box-shadow:0 0 8px #ff4d9a,0 0 22px #ff2d7a,inset 0 0 14px rgba(255,45,122,.55),inset 0 0 36px rgba(255,45,122,.25);pointer-events:none;z-index:0;animation:hum 3s ease-in-out infinite}
+@keyframes hum{0%,100%{opacity:1}50%{opacity:.72}}
+.mh{position:fixed;bottom:-30px;left:0;z-index:1;pointer-events:none;color:#ff8fc0;text-shadow:0 0 6px #ff4d9a,0 0 14px #ff2d7a;animation:rise linear forwards}
+@keyframes rise{0%{transform:translate(0,0)}50%{transform:translate(var(--dx),-60vh)}100%{transform:translate(calc(var(--dx) * -.5),-115vh)}}
+@keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.1)}30%{transform:scale(1)}45%{transform:scale(1.07)}60%{transform:scale(1)}}
+h1{text-shadow:0 0 4px #fff,0 0 12px #ff7ab3,0 0 28px #ff2d7a,0 0 56px #ff2d7a;font-weight:400;font-size:clamp(2.2rem,9vw,3.6rem);line-height:1.1;margin:22px 0 10px;animation:fade 1.6s ease both .3s}
+p{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:1rem;letter-spacing:.12em;text-transform:uppercase;color:#ffe9a8;text-shadow:0 0 8px rgba(255,213,74,.8),0 0 20px rgba(255,179,0,.5);margin:0;animation:fade 1.6s ease both 1s}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.lights{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;display:flex;justify-content:space-around;z-index:3;pointer-events:none}
+.lights::before{content:"";position:absolute;left:0;right:0;top:3px;height:2px;background:#3b2a1a;opacity:.7}
+.lights i{width:12px;height:16px;border-radius:50% 50% 50% 50%/40% 40% 60% 60%;margin-top:4px;animation:tw 1.8s ease-in-out infinite;position:relative}
+@keyframes tw{0%,100%{opacity:1;box-shadow:0 0 12px 3px currentColor}50%{opacity:.35;box-shadow:0 0 3px 0 currentColor}}
+.snow{position:fixed;top:0;left:0;z-index:1;pointer-events:none;border-radius:50%;background:radial-gradient(circle,#fff 0,rgba(255,255,255,.85) 45%,rgba(255,255,255,0) 72%);animation:fall linear forwards;will-change:transform}
+@keyframes fall{0%{transform:translate(0,-8vh)}50%{transform:translate(var(--dx),54vh)}100%{transform:translate(calc(var(--dx) * -.6),110vh)}}
+</style>
+</head>
+<body>
+<div class="lights" id="lights" aria-hidden="true"></div>
+<main>
+<div class="hw"><i class="sp" style="left:-14%;top:4%;font-size:22px">✦</i><i class="sp" style="right:-12%;top:14%;font-size:16px;animation-delay:.7s">✦</i><i class="sp" style="right:-6%;bottom:6%;font-size:24px;animation-delay:1.3s">✧</i><i class="sp" style="left:-8%;bottom:14%;font-size:15px;animation-delay:.3s">✧</i>
+<svg class="heart" viewBox="0 0 100 90" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs><linearGradient id="hg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff4d7d"/><stop offset="1" stop-color="#c2185b"/></linearGradient></defs>
+<path d="M50 85 C10 55 2 32 14 17 C26 3 45 8 50 24 C55 8 74 3 86 17 C98 32 90 55 50 85Z" fill="url(#hg)" stroke="#ffc2dc" stroke-width="1.8"/>
+<path d="M22 24 C26 17 35 15 40 19" stroke="#fff" stroke-opacity=".55" stroke-width="4" fill="none" stroke-linecap="round"/>
+</svg></div>
+<h1>Приглашаю тебя на свидание</h1>
+<p>только ты и я</p>
+</main>
+<script>
+var cols=['#ff4d4d','#ffd54a','#5ce07a','#6ec6ff'],L=document.getElementById('lights');
+for(var k=0;k<14;k++){var b=document.createElement('i');b.style.background=cols[k%4];b.style.color=cols[k%4];b.style.animationDelay=(k%4)*.45+'s';L.appendChild(b)}
+function flake(early){var e=document.createElement('div');e.className='snow';
+var far=Math.random()<.5,s=far?(3+Math.random()*4):(7+Math.random()*9),d=far?(11+Math.random()*6):(6+Math.random()*5);
+e.style.width=e.style.height=s+'px';e.style.left=Math.random()*100+'vw';
+e.style.opacity=far?(.35+Math.random()*.3):(.7+Math.random()*.3);
+if(!far&&s>12)e.style.filter='blur(1px)';
+e.style.setProperty('--dx',(Math.random()*90-45)+'px');
+e.style.animationDuration=d+'s';
+if(early)e.style.animationDelay='-'+(Math.random()*d)+'s';
+document.body.appendChild(e);setTimeout(function(){e.remove()},d*1000+500)}
+for(var i=0;i<70;i++)flake(true);
+setInterval(flake,140);
+function mh(){var e=document.createElement('div');e.className='mh';e.textContent='♥';var s=10+Math.random()*16,d=7+Math.random()*5;
+e.style.fontSize=s+'px';e.style.left=Math.random()*100+'vw';e.style.opacity=.5+Math.random()*.5;
+e.style.setProperty('--dx',(Math.random()*80-40)+'px');e.style.animationDuration=d+'s';
+document.body.appendChild(e);setTimeout(function(){e.remove()},d*1000+300)}
+for(var j=0;j<6;j++)setTimeout(mh,j*500);
+setInterval(mh,900);
+</script>
+</body>
+</html>
